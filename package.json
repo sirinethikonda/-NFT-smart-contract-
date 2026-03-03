@@ -1,0 +1,19 @@
+{
+  "name": "nft-contract",
+  "version": "1.0.0",
+  "description": "ERC-721 NFT Smart Contract",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.20.1",
+    "chai": "^4.4.1",
+    "ethers": "^6.11.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

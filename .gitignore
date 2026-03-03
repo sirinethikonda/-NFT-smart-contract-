@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Hardhat specific
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Testing and coverage
+coverage/
+coverage.json
+
+# Temporary logs
+compile.log
+compile_output.txt
+test-output.log
+test_output.txt
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

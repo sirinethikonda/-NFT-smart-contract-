@@ -1,0 +1,6 @@
+node_modules
+cache
+artifacts
+.git
+test_output.txt
+compile_output.txt
